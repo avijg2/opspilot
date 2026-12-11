@@ -1,0 +1,19 @@
+{
+  "golden_set": "30 incidents, 5 per failure type + 5 healthy, seed 42",
+  "opspilot": {
+    "n": 30,
+    "classification_accuracy": 1.0,
+    "root_cause_accuracy": 1.0,
+    "correct_fix_rate": 1.0,
+    "false_escalation_rate": 0.0,
+    "abstention_rate": 0.0
+  },
+  "baseline_first_error_only": {
+    "n": 30,
+    "classification_accuracy": 0.6667,
+    "root_cause_accuracy": 1.0,
+    "correct_fix_rate": 0.6,
+    "false_escalation_rate": 0.0,
+    "abstention_rate": 0.0
+  }
+}
