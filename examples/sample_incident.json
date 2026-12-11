@@ -1,0 +1,1 @@
+{"bad_rows_sample":["row_1000","row_1001","row_1002"],"citations":["ERROR validate: Null customer_id in 27 rows","ERROR validate: Negative amount in 27 rows; first bad row row_1000"],"failing_step":"validate","failure_type":"data_issue","pipeline":"billing_sync","proposed_fix":["quarantine_rows","rerun_from_step"],"requires_approval":true,"run_id":"run_0000"}
